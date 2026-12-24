@@ -3,6 +3,7 @@
 Everything is handled as a small shift from BIPM's official 2025 value, in parts in 10^18.
 
 BIPM's measurements are read from its own file (StdFreq2026.zip, https://doi.org/10.59161/StdFreq2026).
+SHA-256 of the version used: de144b7e49391fff9370fd9730edd16cd16150d8395a5bf78ac070ea5858b089
 The 22 newer ratios are typed in below, exactly as their papers print them.
 """
 import re

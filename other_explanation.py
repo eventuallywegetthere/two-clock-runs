@@ -49,7 +49,7 @@ class Test:
         return self.data.A[rows], y[rows], self.data.V[np.ix_(rows, rows)]
 
     def run(self, title):
-        data, rng = self.data, np.random.default_rng(1)
+        data, rng = self.data, np.random.default_rng(1)              # fixed seed; a last digit may still differ elsewhere
         pair = self.two_worst_runs(data.y)
         real = noise_needed(*self.without(pair, data.y))
         L, noises = np.linalg.cholesky(data.V), []

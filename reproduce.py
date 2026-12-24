@@ -164,6 +164,12 @@ def main():
 
 
 def daily():
+    """How slow the clocks looked. The two CSV files are read off Fig. S1 of arXiv:2505.06763, good to a few parts in 10^18.
+
+    paris_daily.csv: two strontium clocks against the German ytterbium ion clock. The figure plots differences from 2021
+    reference values; 17 is subtracted to put zero where the newer ratios put a good strontium clock.
+    paris_partners.csv: the Paris clock against each of its four partner clocks, as plotted.
+    """
     with open(Path(__file__).with_name("paris_daily.csv")) as file:
         days = [row for row in csv.DictReader(file)]
     for name in ("Paris strontium clock", "German strontium clock"):
