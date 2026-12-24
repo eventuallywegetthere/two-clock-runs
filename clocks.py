@@ -260,7 +260,8 @@ def noise_needed(A, y, V):
 
 def ratio(top, bottom):
     row = np.zeros(14)
-    row[NUMBER[top] - 1], row[NUMBER[bottom] - 1] = 1, -1
+    row[NUMBER[top] - 1] += 1
+    row[NUMBER[bottom] - 1] -= 1
     return row
 
 

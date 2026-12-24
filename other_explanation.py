@@ -5,8 +5,8 @@
 If every clock run in the list were off, the rest of the list should still disagree once the two worst runs are left out.
 This simulates measurements in which every run is off and treats them the way sections 2 and 3 treat the real ones: find
 the two runs whose errors would explain the most, leave out their measurements, and see how much noise is still needed.
-The errors follow a normal distribution. Their typical size (standard deviation) is what it takes to explain the total
-disagreement. Clock runs that appear only in the newer ratios are left as they are. Sizes are in parts in 10^18.
+The errors follow a normal distribution, and then one where large errors are more common (Student's t with 3 degrees of
+freedom). Their typical size (standard deviation) is what it takes to explain the total disagreement. Clock runs that appear only in the newer ratios are left as they are. Sizes are in parts in 10^18.
 """
 import numpy as np
 
@@ -49,17 +49,24 @@ class Test:
         return self.data.A[rows], y[rows], self.data.V[np.ix_(rows, rows)]
 
     def run(self, title):
-        data, rng = self.data, np.random.default_rng(1)              # fixed seed; a last digit may still differ elsewhere
+        data = self.data
         pair = self.two_worst_runs(data.y)
         real = noise_needed(*self.without(pair, data.y))
-        L, noises = np.linalg.cholesky(data.V), []
-        for _ in range(SIMULATIONS):
-            y = L @ rng.normal(size=len(data.y)) + self.size * self.E @ rng.normal(size=self.E.shape[1])
-            noises.append(self.noise(*self.without(self.two_worst_runs(y), y)))
-        low = np.mean(np.array(noises) <= real)
+        noises = self.simulate(lambda rng, runs: rng.normal(size=runs))
+        heavier = self.simulate(lambda rng, runs: rng.standard_t(3, size=runs) / 3**.5)        # same standard deviation
         print(f"{title}\n   the two worst runs are {' and '.join(self.names[i] for i in pair)}; without them the noise needed is {real:.1f}")
         print(f"   if all {len(self.listed)} clock runs in BIPM's list were off, typically by {self.size:.0f}, it would typically be "
-              f"{np.median(noises):.0f},\n   and as low as {real:.1f} in {low:.1%} of {SIMULATIONS} simulations")
+              f"{np.median(noises):.0f},\n   and as low as {real:.1f} in {np.mean(noises <= real):.1%} of {SIMULATIONS} simulations")
+        print(f"   if large errors are more common, it would typically be {np.median(heavier):.0f}, and as low as {real:.1f} in {np.mean(heavier <= real):.1%}")
+
+    def simulate(self, draw):
+        """The noise still needed without the two worst runs, in simulated measurements. draw: the errors of the clock runs."""
+        rng = np.random.default_rng(1)                               # fixed seed; a last digit may still differ elsewhere
+        L, noises = np.linalg.cholesky(self.data.V), []
+        for _ in range(SIMULATIONS):
+            y = L @ rng.normal(size=len(self.data.y)) + self.size * self.E @ draw(rng, self.E.shape[1])
+            noises.append(self.noise(*self.without(self.two_worst_runs(y), y)))
+        return np.array(noises)
 
     @staticmethod
     def noise(A, y, V):
