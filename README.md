@@ -1,4 +1,4 @@
-# Code for the clock post
+# Recalculating BIPM's 2025 clock values
 
 These scripts redo BIPM's 2025 calculation from its own data and print the calculated numbers in [the technical note](https://eventuallywegetthere.com/two-clock-runs/note/) to [the post](https://eventuallywegetthere.com/two-clock-runs/).
 
