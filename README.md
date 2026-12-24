@@ -11,4 +11,4 @@ python other_explanation.py path/to/StdFreq2026.zip
 
 `reproduce.py` prints the main results, and `other_explanation.py` tests whether BIPM's list could be less reliable throughout. Their results are saved in `output.txt` and `output_other_explanation.txt`.
 
-The 22 ratios published since BIPM's list, with their sources, are in `clocks.py`. `paris_daily.csv` and `paris_partners.csv` are read off Fig. S1 of [the 2022 campaign paper](https://arxiv.org/abs/2505.06763).
+The 22 ratios published after BIPM's cut-off, with their sources, are in `clocks.py`. `paris_daily.csv` and `paris_partners.csv` are read off Fig. S1 of [the 2022 campaign paper](https://arxiv.org/abs/2505.06763).
