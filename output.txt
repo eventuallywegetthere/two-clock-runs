@@ -1,0 +1,124 @@
+
+1. Does this reproduce BIPM's own result?
+-----------------------------------------
+146 measurements; extra noise 53.24 (BIPM: 53.24); largest difference from the 14 official values 0.0000
+
+2. Misfit (chi-squared) with no noise added, and in brackets what is expected
+-----------------------------------------------------------------------------
+BIPM's 146 measurements           213.9 (132)   without the nine  127.7 (123)   excess removed 94.2%
+with the 22 newer ratios          545.4 (154)   without the nine  154.8 (145)   excess removed 97.5%
+Excess removed, and the noise still needed, when other groups are left out:
+   Paris 2022 only                 BIPM's data  70.7%, noise 25.7      with the newer ratios  26.0%, noise 28.2
+   Boulder Sr 2018 only            BIPM's data   1.8%, noise 56.2      with the newer ratios  71.3%, noise 48.3
+   Paris + Boulder Sr (the nine)   BIPM's data  94.2%, noise  9.8      with the newer ratios  97.5%, noise  5.4
+   Paris + Turin Yb 2022           BIPM's data  96.3%, noise 17.4      with the newer ratios  26.9%, noise 29.0
+
+3. The next calculation: noise needed, then the shift from the 2025 value and the stated uncertainty
+----------------------------------------------------------------------------------------------------
+                                                     noise        Yb+(E3)/Sr             Yb/Sr            Al+/Sr
+2025 list                                             53.2      +0.0 +- 57.6      +0.0 +- 59.9      +0.0 +- 93.6
+2025 list without the nine                             9.8     -93.2 +- 37.8     -94.0 +- 50.4     -91.7 +- 57.1
+2025 list, shared error of 100 for Paris only         21.5     -60.7 +- 40.5     -31.4 +- 34.9     -14.7 +- 42.4
+newer ratios added, same recipe                       50.6     -43.9 +- 38.0     -56.4 +- 40.5     -76.0 +- 56.1
+newer ratios added, without the nine                   5.4     -79.9 +- 11.7    -107.3 +-  8.6    -117.6 +-  9.8
+newer ratios added, shared error of 50                14.8     -81.2 +- 18.5    -103.7 +- 18.1    -114.4 +- 20.9
+newer ratios added, shared error of 100                4.7     -78.9 +- 11.1    -107.5 +-  7.8    -116.9 +-  8.8
+newer ratios added, shared error of 200                3.0     -77.9 +-  9.6    -107.6 +-  5.9    -117.1 +-  6.7
+   stated uncertainty with    the nine: Sr against caesium 163; Yb+(E3)/Sr 38, Yb/Sr 40, Al+/Sr 56, Al+/Yb 59, Yb+(E3)/Yb 47, Sr+/Yb+(E3) 79, In+/Sr 76, Hg/Sr 116
+   stated uncertainty without the nine: Sr against caesium 151; Yb+(E3)/Sr 12, Yb/Sr 9, Al+/Sr 10, Al+/Yb 10, Yb+(E3)/Yb 14, Sr+/Yb+(E3) 14, In+/Sr 20, Hg/Sr 104
+The 22 newer ratios against the 2025 values: at most 1.82 combined uncertainties apart
+
+4. The same with other choices of newer ratios (same recipe, then without the nine)
+-----------------------------------------------------------------------------------
+without the Boulder 2025 paper                        51.5     -41.1 +- 38.8     -47.1 +- 45.1     -60.4 +- 72.4
+                                                       6.6     -81.2 +- 12.9    -110.0 +- 13.9    -116.9 +- 20.2
+without Wuhan-Shanghai                                50.4     -42.1 +- 38.1     -49.6 +- 42.9     -73.2 +- 56.3
+                                                       5.9     -80.2 +- 12.2    -106.3 +- 11.7    -117.2 +- 11.0
+without the PTB transportable clock                   51.1     -40.5 +- 40.4     -55.3 +- 41.0     -75.5 +- 56.7
+                                                       5.2     -85.2 +- 15.6    -107.8 +-  8.4    -118.2 +-  9.5
+without the 2023 European campaign                    55.9     -28.1 +- 49.8     -46.0 +- 48.8     -71.8 +- 62.4
+                                                       8.4     -80.5 +- 15.7    -107.4 +- 12.2    -118.0 +- 13.7
+without D, K, L, W and T                              51.7     -38.5 +- 40.7     -50.9 +- 41.8     -58.5 +- 64.4
+                                                       5.7     -81.0 +- 13.4    -106.4 +-  9.0    -115.3 +- 10.7
+only the most precise: A1-A3, V, H, F                 57.1     -18.5 +- 54.5     -38.9 +- 50.4     -52.6 +- 71.7
+                                                       9.5     -82.2 +- 19.6    -105.5 +- 13.7    -114.1 +- 16.4
+2022 and 2023 campaigns linked by shared clocks       50.7     -40.3 +- 38.9     -58.1 +- 42.2     -76.6 +- 56.5
+                                                       4.8     -77.7 +- 11.5    -107.5 +-  8.0    -117.5 +-  9.0
+plus Turin Yb / PTB Sr4 (a project report)            50.3     -45.1 +- 37.7     -60.6 +- 38.5     -77.6 +- 55.6
+                                                       5.0     -79.5 +- 11.3    -107.2 +-  8.0    -117.5 +-  9.2
+   that ratio on its own: -102 +- 22 from the 2025 value
+If every stated error bar were 5% larger: noise 42.5 with the nine, 0.0 without
+
+5. Direct comparisons with strontium-87 that claim an error bar under 50, against the fit with a shared error of 100
+--------------------------------------------------------------------------------------------------------------------
+q66   Yb in Nemitz2016 / Sr in Nemitz2016              off by   +25.3 +- 45.5 =  0.6 error bars
+q67   88Sr in Takano2017 / Sr in Takano2017            off by   -22.0 +- 23.0 =  1.0 error bars
+q77   88Sr in Origlia2018 / Sr in Origlia2018          off by   +32.0 +- 28.0 =  1.1 error bars
+q92   Yb+(E3) in Dorscher2020 / Sr in Dorscher2020     off by   -28.3 +- 25.0 =  1.1 error bars
+q102  Yb in Beloy2021 / Sr in Beloy2021                off by  +107.5 +-  6.8 = 15.8 error bars   <- one of the nine
+q103  Al+ in Beloy2021 / Sr in Beloy2021               off by  +119.9 +-  8.0 = 14.9 error bars   <- one of the nine
+q114  NPL-E3Yb+3 2022 / NPL-Sr1 2022                   off by   -36.4 +- 24.1 =  1.5 error bars
+q146  PTB-In1 2022 / SYRTE-Sr2 2022                    off by  +196.5 +- 24.4 =  8.1 error bars   <- one of the nine
+q148  PTB-Yb1E3 2022 / SYRTE-Sr2 2022                  off by  +212.3 +- 21.4 =  9.9 error bars   <- one of the nine
+q149  IT-Yb1 2022 / SYRTE-Sr2 2022                     off by  +217.5 +- 29.8 =  7.3 error bars   <- one of the nine
+A1    NIST Al+ 2025 / JILA Sr 2025                     off by    -0.7 +-  2.2 =  0.3 error bars
+A3    NIST Yb 2025 / JILA Sr 2025                      off by    +3.8 +-  3.1 =  1.2 error bars
+P8    NPL Yb+ 2023 / NPL Sr 2023                       off by   -11.0 +- 15.4 =  0.7 error bars
+P10   PTB Yb+ 2023 / NPL Sr 2023                       off by   -13.0 +- 14.7 =  0.9 error bars
+P11   INRIM Yb 2023 / NPL Sr 2023                      off by    -0.3 +- 26.5 =  0.0 error bars
+D     PTB Al+ 2025 / PTB Sr3 early 2025                off by   -23.3 +- 13.8 =  1.7 error bars
+V     PTB Yb+ 2023-25 / PTB Sr4 2023-25                off by    +5.8 +-  4.3 =  1.3 error bars
+H     Wuhan Yb 2026 / Shanghai Sr 2026                 off by    -1.3 +-  2.1 =  0.6 error bars
+K     PTB Yb+ 2025 / PTB Sr3 2025                      off by    -6.3 +- 10.0 =  0.6 error bars
+14 comparisons that aren't among the nine; the furthest off is 1.7 error bars
+
+6. Letting any clock run have one unknown shift: how far does the misfit fall?
+------------------------------------------------------------------------------
+(clock runs with no other link to the rest can't be tested and are skipped)
+BIPM's 146 measurements: misfit 213.9; 108 clock runs, 5776 pairs
+   one shift    - 63.6 -> 150.3   SYRTE-Sr2 2022
+   one shift    - 44.9 -> 169.0   PTB-Yb1E3 2022
+   one shift    - 29.1 -> 184.8   NPL-Sr1 2022
+   one shift    - 28.7 -> 185.2   NPL-E3Yb+3 2022
+   two shifts   - 84.8 -> 129.1   Sr in Beloy2021 + SYRTE-Sr2 2022
+   two shifts   - 84.4 -> 129.5   Yb in Beloy2021 + SYRTE-Sr2 2022
+   two shifts   - 81.0 -> 132.9   SYRTE-Sr2 2022 + IT-Yb1 2022
+   two shifts   - 74.5 -> 139.3   PTB-Yb1E3 2022 + SYRTE-Sr2 2022
+   two shifts   - 73.1 -> 140.8   Hg+ in Stalnaker2007 + SYRTE-Sr2 2022
+   two shifts   - 73.1 -> 140.8   Al+ in Rosenband2008 or Hg+ in Rosenband2008 + SYRTE-Sr2 2022
+with the 22 newer ratios: misfit 545.4; 125 clock runs, 7748 pairs
+   one shift    -280.4 -> 265.0   Sr in Beloy2021
+   one shift    -106.8 -> 438.5   SYRTE-Sr2 2022
+   one shift    - 49.9 -> 495.4   Al+ in Beloy2021
+   one shift    - 46.9 -> 498.5   Yb in Beloy2021
+   two shifts   -388.0 -> 157.4   Sr in Beloy2021 + SYRTE-Sr2 2022
+   two shifts   -317.0 -> 228.4   Sr in Beloy2021 + PTB-Yb1E3 2022
+   two shifts   -289.1 -> 256.2   Hg+ in Stalnaker2007 + Sr in Beloy2021
+   two shifts   -289.1 -> 256.2   Al+ in Rosenband2008 or Hg+ in Rosenband2008 + Sr in Beloy2021
+   two shifts   -288.0 -> 257.4   Yb in Hisai2020 or Sr in Hisai2020 + Sr in Beloy2021
+   two shifts   -286.9 -> 258.4   Yb in Lemke2009 + Sr in Beloy2021
+
+7. A test with a known answer: the three precise results of the German clock BIPM left out (PTB Sr3, 2022) are put back
+-----------------------------------------------------------------------------------------------------------------------
+with the 22 newer ratios: 171 measurements, misfit 592.3, expected 157
+   1. Sr in Beloy2021                              misfit  592.3 ->  313.5   shift  -111.3 +- 6.7
+   2. SYRTE-Sr2 2022                               misfit  313.5 ->  232.5   shift  -175.7 +- 19.5
+   3. PTB-Sr3 2022                                 misfit  232.5 ->  158.2   shift   -49.6 +- 5.8
+   4. Al+ in Rosenband2008 or Hg+ in Rosenband2008 misfit  158.2 ->  149.4   shift -1893.9 +- 639.5
+   5. Yb in Hisai2020 or Sr in Hisai2020           misfit  149.4 ->  141.8   shift  +717.7 +- 259.0
+BIPM's measurements only: 149 measurements, misfit 222.0, expected 135
+   1. SYRTE-Sr2 2022                               misfit  222.0 ->  156.4   shift  -159.0 +- 19.6
+   2. PTB-Yb1E3 2022                               misfit  156.4 ->  140.8   shift   +59.6 +- 15.1
+   3. Al+ in Rosenband2008 or Hg+ in Rosenband2008 misfit  140.8 ->  131.3   shift -1977.3 +- 639.6
+   4. Yb in Beloy2021                              misfit  131.3 ->  123.0   shift   +53.7 +- 18.7
+   5. Yb in Hisai2020 or Sr in Hisai2020           misfit  123.0 ->  116.0   shift  +683.2 +- 259.2
+
+8. The Paris clock day by day, 28 February to 1 April 2022 (read off Fig. S1 of arXiv:2505.06763)
+-------------------------------------------------------------------------------------------------
+Paris strontium clock   31 days, slow by 113 to 375, a range of 262
+German strontium clock  21 days, slow by 34 to 71, a range of 37
+The rise from 3-6 March to 7-10 March, as seen by each partner clock:
+   indium ion (Germany)         +129
+   ytterbium ion (Germany)      +151
+   ytterbium (Turin)             +98
+   strontium (Germany)          +129

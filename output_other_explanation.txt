@@ -1,0 +1,15 @@
+With the newer ratios added
+   the two worst runs are Sr in Beloy2021 and SYRTE-Sr2 2022; without them the noise needed is 5.4
+   if all 134 clock runs in BIPM's list were off, typically by 57, it would typically be 33,
+   and as low as 5.4 in 4.3% of 5000 simulations
+
+BIPM's data alone
+   the two worst runs are Sr in Beloy2021 and SYRTE-Sr2 2022; without them the noise needed is 9.8
+   if all 134 clock runs in BIPM's list were off, typically by 55, it would typically be 35,
+   and as low as 9.8 in 24.3% of 5000 simulations
+
+If every clock run in BIPM's list is off, with the newer ratios added
+   Yb+(E3)/Sr     -75 +- 9 from the 2025 value
+   Yb/Sr         -107 +- 4 from the 2025 value
+   Al+/Sr        -119 +- 5 from the 2025 value
+   furthest off: SYRTE-Sr2 2022 -143, Sr in Beloy2021 -76, Sr+ in Marceau2025 +53, IT-Yb1 2022 +52
